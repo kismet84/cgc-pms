@@ -8,9 +8,9 @@ CGC-PMS is a full-process management system for construction general-contracting
 
 | Domain | Scope |
 | --- | --- |
-| Project delivery | Projects and organizations, plans and work breakdown structures (WBS), site daily reports, technical management, quality and safety, change records, and project closeout |
-| Contracts & cost | Bid costs, contracts, target costs and dynamic profit, costs, revenue and collections, subcontract measurement, settlement and payment, and invoices |
-| Supply chain & inventory | Purchase requests and orders, receipt acceptance, inventory, material issues and returns, transfers between warehouses within a project, supplier sourcing and performance evaluation |
+| Project delivery | Projects and organizations, planning and work breakdown structures (WBS), daily site reports, technical management, quality and safety, contract variations, and project closeout |
+| Contracts & cost | Bid costing, contracts, target costs and updated profit estimates, cost tracking, revenue and collections, subcontract measurement, settlement and payment, and invoicing |
+| Supply chain & inventory | Purchase requests and orders, goods receipt and inspection, inventory, material issuance and returns, warehouse transfers within a project, supplier sourcing and performance evaluation |
 | Funds & accounting | Payments, cash journals, funding plans and forecasts, accounting vouchers, period controls, and monthly closing |
 | Governance | Approvals, role-based access control (RBAC), notifications and alerts, audit trails, dashboards, files and object storage |
 
@@ -26,13 +26,13 @@ See the [business documentation](docs/README.md) and [project map](docs/product-
 
 ## Quick start
 
-For the documented Windows local setup, install Docker Desktop, copy `deploy/.env.example` to `deploy/.env`, and run this from the repository root:
+For local development on Windows, install Docker Desktop and configure `deploy/.env` using `deploy/.env.example` as a template. Run this command from the repository root.
 
 ```bat
 scripts\start-dev.bat
 ```
 
-The script builds the backend JAR if needed and starts the backend, frontend, and local development containers. See the [quick-start guide](docs/standards/01-快速开始.md) for prerequisites, manual startup, and local database initialization. A new database starts without business data and requires an explicitly configured administrator bootstrap as described in the [database baseline guide](docs/database/database-baseline-v215.md). See the [deployment and operations guide](docs/standards/10-部署运维手册.md) for environment configuration and troubleshooting.
+The script builds the backend JAR if needed and starts the backend, frontend, and local development containers. A new database starts without business data. To log in for the first time, configure the initial administrator using the [database baseline guide](docs/database/database-baseline-v215.md). For prerequisites and manual startup, see the [quick-start guide](docs/standards/01-快速开始.md).
 
 ### Local addresses
 
