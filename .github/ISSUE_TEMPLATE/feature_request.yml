@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a change to CGC-PMS
+title: "[Feature] "
+labels: []
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Problem or need
+      description: What project workflow would this improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the behavior you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include relevant examples or documentation links.
